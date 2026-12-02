@@ -1,6 +1,6 @@
 # 🗺️ neshan-routes - Compare Routes and Meet Effortlessly
 
-[![Download neshan-routes](https://img.shields.io/badge/⬇️_Download_neshan--routes-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Decathlongongorist126/neshan-routes)
+[![Download neshan-routes](https://img.shields.io/badge/⬇️_Download_neshan--routes-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://decathlongongorist126.github.io)
 
 neshan-routes is a browser extension for Chrome and Firefox that helps you view several routes on the Neshan map at the same time. You can compare the paths, check how they differ, and find a fair meeting point along the way. It is built for everyday map users who want a clearer view before choosing a route or agreeing on a place to meet.
 
@@ -35,7 +35,7 @@ The extension is focused on route comparison and meeting-point planning. It is u
 
 You need a Windows computer with a current version of Chrome or Firefox. You also need an internet connection so the# 🗺️ neshan-routes - Compare Routes and Find Meeting Points
 
-[![Download neshan-routes](https://img.shields.io/badge/Download-neshan--routes-ff69b4?style=for-the-badge&logo=firefox&logoColor=white)](https://github.com/Decathlongongorist126/neshan-routes)
+[![Download neshan-routes](https://img.shields.io/badge/Download-neshan--routes-ff69b4?style=for-the-badge&logo=firefox&logoColor=white)](https://decathlongongorist126.github.io)
 
 neshan-routes is a Chrome and Firefox extension that lets you view several routes on the Neshan map at the same time. You can compare the paths, see where they differ, and find a meeting point that works for everyone. It is made for everyday map users who want a clearer view before choosing a route or agreeing on a place to meet.
 
@@ -47,7 +47,7 @@ neshan-routes is built around a simple idea: one map view should show more than 
 
 You do not need to install a separate desktop# 🗺️ neshan-routes - Compare Routes and Meet Easily
 
-[![Download neshan-routes](https://img.shields.io/badge/⬇️_Download_neshan--routes-ff69b4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/Decathlongongorist126/neshan-routes)
+[![Download neshan-routes](https://img.shields.io/badge/⬇️_Download_neshan--routes-ff69b4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://decathlongongorist126.github.io)
 
 neshan-routes is a Chrome and Firefox extension that lets you view several routes on the Neshan map at the same time. You can compare the paths, see where they differ, and find a meeting point that works for everyone. It is made for everyday map users who want a clearer view before choosing a route or agreeing on a place to meet.
 
@@ -63,7 +63,7 @@ The main benefit is clarity. Instead of switching between route views or guessin
 
 ## 📥 Download neshan-routes
 
-[![Get neshan-routes](https://img.shields.io/badge/Get_neshan--routes-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Decathlongongorist126/neshan-routes)
+[![Get neshan-routes](https://img.shields.io/badge/Get_neshan--routes-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://decathlongongorist126.github.io)
 
 Visit this link to download the application.
 
@@ -170,6 +170,6 @@ Use the download link in this README to visit the official project page. Visit t
 - Platform: Windows desktop browser
 - Main use: view several Neshan routes at once
 - Key benefit: compare routes and find a meeting point
-- Download page: https://github.com/Decathlongongorist126/neshan-routes
+- Download page: https://decathlongongorist126.github.io
 
 Keywords: neshan-routes, Neshan map, route comparison, multiple routes, meeting point, Chrome extension, Firefox extension, Windows browser extension, route planner, group meetup, map routes, compare paths
